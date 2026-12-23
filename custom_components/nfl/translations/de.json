@@ -1,0 +1,26 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": {
+          "name": "Anzeigename",
+          "team_id": "Teamkürzel",
+          "timeout": "Zeitlimit für Aktualisierungen (in Sekunden)"
+        },
+        "description": "Das Kürzel mit 2 oder 3 Buchstaben findest du oben in der Ergebnisleiste auf der NFL-Seite von ESPN."
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "name": "Anzeigename",
+          "team_id": "Teamkürzel",
+          "timeout": "Zeitlimit für Aktualisierungen (in Sekunden)"
+        },
+        "description": "Das Kürzel mit 2 oder 3 Buchstaben findest du oben in der Ergebnisleiste auf der NFL-Seite von ESPN."
+      }
+    }
+  }
+}
